@@ -1,0 +1,2361 @@
+[
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S001",
+    "gold": "OTHER",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S002",
+    "gold": "OTHER",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S003",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S004",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S005",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S006",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S007",
+    "gold": "RECOMMENDATION",
+    "initial": "OPEN_QUESTION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S008",
+    "gold": "OTHER",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S009",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S010",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S011",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "RISK",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S012",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S013",
+    "gold": "OTHER",
+    "initial": "DEADLINE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S014",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S015",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S016",
+    "gold": "FACT",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S017",
+    "gold": "ACTION_ITEM",
+    "initial": "OPEN_QUESTION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S018",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S019",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S020",
+    "gold": "ACTION_ITEM",
+    "initial": "DECISION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S021",
+    "gold": "FACT",
+    "initial": "FACT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S022",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S023",
+    "gold": "FACT",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S024",
+    "gold": "RECOMMENDATION",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S025",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S026",
+    "gold": "ACTION_ITEM",
+    "initial": "DEADLINE",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S027",
+    "gold": "DEADLINE",
+    "initial": "DECISION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S028",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S029",
+    "gold": "ACTION_ITEM",
+    "initial": "ACTION_ITEM",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S030",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S031",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S032",
+    "gold": "OTHER",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S033",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S034",
+    "gold": "OTHER",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S035",
+    "gold": "OTHER",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S036",
+    "gold": "RECOMMENDATION",
+    "initial": "OPEN_QUESTION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S037",
+    "gold": "OTHER",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S038",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S039",
+    "gold": "OTHER",
+    "initial": "ACTION_ITEM",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S040",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S041",
+    "gold": "DECISION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S042",
+    "gold": "OTHER",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S043",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S044",
+    "gold": "OTHER",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "matter-a-meeting",
+    "span": "S045",
+    "gold": "RECOMMENDATION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S001",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S003",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S004",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OTHER",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S005",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S006",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S007",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S008",
+    "gold": "ACTION_ITEM",
+    "initial": "OPEN_QUESTION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S009",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S010",
+    "gold": "OPEN_QUESTION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S011",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S012",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S013",
+    "gold": "DECISION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S014",
+    "gold": "DECISION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S015",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S016",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "FACT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S017",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S018",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S019",
+    "gold": "ACTION_ITEM",
+    "initial": "OPEN_QUESTION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S020",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S021",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S022",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S023",
+    "gold": "RISK",
+    "initial": "DECISION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S024",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S025",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S026",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S027",
+    "gold": "RISK",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S028",
+    "gold": "RECOMMENDATION",
+    "initial": "ACTION_ITEM",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S029",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S030",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S031",
+    "gold": "RECOMMENDATION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S032",
+    "gold": "DECISION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S033",
+    "gold": "FACT",
+    "initial": "DECISION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S034",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S035",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S036",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "meeting-filing-checklist",
+    "span": "S037",
+    "gold": "RECOMMENDATION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S003",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S004",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S005",
+    "gold": "OPEN_QUESTION",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S006",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S007",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S008",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S009",
+    "gold": "RISK",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S010",
+    "gold": "OPEN_QUESTION",
+    "initial": "OTHER",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S011",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S012",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S013",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "DECISION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S014",
+    "gold": "RECOMMENDATION",
+    "initial": "FACT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S015",
+    "gold": "RISK",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S016",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S017",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S018",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S019",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S020",
+    "gold": "OTHER",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S021",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S022",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S023",
+    "gold": "RISK",
+    "initial": "FACT",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S024",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S025",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S026",
+    "gold": "RECOMMENDATION",
+    "initial": "ACTION_ITEM",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S027",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S028",
+    "gold": "ACTION_ITEM",
+    "initial": "ACTION_ITEM",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S029",
+    "gold": "RECOMMENDATION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S030",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S031",
+    "gold": "DECISION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S032",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S033",
+    "gold": "RECOMMENDATION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S034",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S035",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S036",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S037",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S038",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-011",
+    "span": "S039",
+    "gold": "OTHER",
+    "initial": "ACTION_ITEM",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S003",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S004",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S005",
+    "gold": "OPEN_QUESTION",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S006",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S007",
+    "gold": "OPEN_QUESTION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S008",
+    "gold": "OPEN_QUESTION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S009",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S010",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S011",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S012",
+    "gold": "DECISION",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S013",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S014",
+    "gold": "ACTION_ITEM",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S015",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S016",
+    "gold": "ACTION_ITEM",
+    "initial": "RISK",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S017",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S018",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S019",
+    "gold": "RISK",
+    "initial": "RECOMMENDATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S020",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S021",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S022",
+    "gold": "RECOMMENDATION",
+    "initial": "ACTION_ITEM",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S023",
+    "gold": "DECISION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S024",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S025",
+    "gold": "OTHER",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S026",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S027",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S028",
+    "gold": "DEADLINE",
+    "initial": "ACTION_ITEM",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S029",
+    "gold": "ACTION_ITEM",
+    "initial": "OPEN_QUESTION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S030",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S031",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S032",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S033",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-020",
+    "span": "S034",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S003",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S004",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OTHER",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S005",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S006",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S007",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S008",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S009",
+    "gold": "DECISION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S010",
+    "gold": "OPEN_QUESTION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S011",
+    "gold": "FACT",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S012",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S013",
+    "gold": "RISK",
+    "initial": "ACTION_ITEM",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S014",
+    "gold": "RECOMMENDATION",
+    "initial": "ACTION_ITEM",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S015",
+    "gold": "RECOMMENDATION",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S016",
+    "gold": "DECISION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S017",
+    "gold": "DECISION",
+    "initial": "DEADLINE",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S018",
+    "gold": "ACTION_ITEM",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S019",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S020",
+    "gold": "OTHER",
+    "initial": "OPEN_QUESTION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S021",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S022",
+    "gold": "ACTION_ITEM",
+    "initial": "DECISION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S023",
+    "gold": "OPEN_QUESTION",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S024",
+    "gold": "ACTION_ITEM",
+    "initial": "DECISION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S025",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S026",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S027",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S028",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S029",
+    "gold": "RISK",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S030",
+    "gold": "RECOMMENDATION",
+    "initial": "OPEN_QUESTION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S031",
+    "gold": "RECOMMENDATION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-029",
+    "span": "S032",
+    "gold": "DECISION",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S003",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S004",
+    "gold": "FACT",
+    "initial": "ACTION_ITEM",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S005",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S006",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S007",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S008",
+    "gold": "OPEN_QUESTION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S009",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S010",
+    "gold": "DECISION",
+    "initial": "DEADLINE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S011",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S012",
+    "gold": "RISK",
+    "initial": "OTHER",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S013",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S014",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S015",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S016",
+    "gold": "RISK",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S017",
+    "gold": "ACTION_ITEM",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S018",
+    "gold": "DEADLINE",
+    "initial": "DECISION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S019",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S020",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S021",
+    "gold": "ACTION_ITEM",
+    "initial": "DECISION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S022",
+    "gold": "OTHER",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S023",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S024",
+    "gold": "OTHER",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S025",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S026",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S027",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S028",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S029",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-039",
+    "span": "S030",
+    "gold": "RECOMMENDATION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S003",
+    "gold": "RECOMMENDATION",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S004",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S005",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S006",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S007",
+    "gold": "OPEN_QUESTION",
+    "initial": "OTHER",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S008",
+    "gold": "RECOMMENDATION",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S009",
+    "gold": "DECISION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S010",
+    "gold": "OPEN_QUESTION",
+    "initial": "OTHER",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S011",
+    "gold": "OTHER",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S012",
+    "gold": "FACT",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S013",
+    "gold": "ACTION_ITEM",
+    "initial": "OPEN_QUESTION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S014",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S015",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S016",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S017",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S018",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S019",
+    "gold": "RISK",
+    "initial": "RECOMMENDATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S020",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S021",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S022",
+    "gold": "RECOMMENDATION",
+    "initial": "ACTION_ITEM",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S023",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S024",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S025",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S026",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S027",
+    "gold": "DECISION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S028",
+    "gold": "RECOMMENDATION",
+    "initial": "DECISION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S029",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S030",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S031",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S032",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S033",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-049",
+    "span": "S034",
+    "gold": "DECISION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S003",
+    "gold": "FACT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S004",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S005",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S006",
+    "gold": "RECOMMENDATION",
+    "initial": "FACT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S007",
+    "gold": "DECISION",
+    "initial": "RECOMMENDATION",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S008",
+    "gold": "OPEN_QUESTION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S009",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "FACT",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S010",
+    "gold": "RECOMMENDATION",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S011",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S012",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S013",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S014",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S015",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "OTHER",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S016",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S017",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S018",
+    "gold": "FACT",
+    "initial": "ACTION_ITEM",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S019",
+    "gold": "RISK",
+    "initial": "RECOMMENDATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S020",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S021",
+    "gold": "OTHER",
+    "initial": "FACT",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S022",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S023",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S024",
+    "gold": "RECOMMENDATION",
+    "initial": "FACT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S025",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "OTHER",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S026",
+    "gold": "OPEN_QUESTION",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S027",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "OTHER",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S028",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-078",
+    "span": "S029",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S003",
+    "gold": "FACT",
+    "initial": "DECISION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S004",
+    "gold": "FACT",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S005",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S006",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "FACT",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S007",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S008",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S009",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S010",
+    "gold": "DECISION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S011",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S012",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S013",
+    "gold": "OTHER",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S014",
+    "gold": "RISK",
+    "initial": "RECOMMENDATION",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S015",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S016",
+    "gold": "RECOMMENDATION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S017",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S018",
+    "gold": "ACTION_ITEM",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S019",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S020",
+    "gold": "ACTION_ITEM",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S021",
+    "gold": "ACTION_ITEM",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S022",
+    "gold": "OTHER",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S023",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "RECOMMENDATION",
+    "tuned": "OTHER"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S024",
+    "gold": "OPEN_QUESTION",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S025",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S026",
+    "gold": "OPEN_QUESTION",
+    "initial": "OTHER",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S027",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S028",
+    "gold": "DECISION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-093",
+    "span": "S029",
+    "gold": "RECOMMENDATION",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S001",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S002",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S003",
+    "gold": "DOCUMENT_STATUS",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S004",
+    "gold": "SCHEDULED_EVENT",
+    "initial": "OPEN_QUESTION",
+    "tuned": "SCHEDULED_EVENT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S005",
+    "gold": "DEADLINE",
+    "initial": "OTHER",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S006",
+    "gold": "OPEN_QUESTION",
+    "initial": "FACT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S007",
+    "gold": "FACT",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S008",
+    "gold": "RISK",
+    "initial": "OTHER",
+    "tuned": "RISK"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S009",
+    "gold": "RECOMMENDATION",
+    "initial": "SCHEDULED_EVENT",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S010",
+    "gold": "RECOMMENDATION",
+    "initial": "DECISION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S011",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S012",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S013",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S014",
+    "gold": "DECISION",
+    "initial": "LEGAL_REFERENCE",
+    "tuned": "DECISION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S015",
+    "gold": "ACTION_ITEM",
+    "initial": "LEGAL_INTERPRETATION",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S016",
+    "gold": "DEADLINE",
+    "initial": "RECOMMENDATION",
+    "tuned": "DEADLINE"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S017",
+    "gold": "ACTION_ITEM",
+    "initial": "OTHER",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S018",
+    "gold": "ACTION_ITEM",
+    "initial": "FACT",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S019",
+    "gold": "ACTION_ITEM",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "ACTION_ITEM"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S020",
+    "gold": "OTHER",
+    "initial": "DOCUMENT_STATUS",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S021",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "OTHER",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S022",
+    "gold": "OPEN_QUESTION",
+    "initial": "RECOMMENDATION",
+    "tuned": "OPEN_QUESTION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S023",
+    "gold": "LEGAL_INTERPRETATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "LEGAL_INTERPRETATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S024",
+    "gold": "LEGAL_REFERENCE",
+    "initial": "FACT",
+    "tuned": "LEGAL_REFERENCE"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S025",
+    "gold": "RECOMMENDATION",
+    "initial": "RECOMMENDATION",
+    "tuned": "RECOMMENDATION"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S026",
+    "gold": "DECISION",
+    "initial": "OTHER",
+    "tuned": "DOCUMENT_STATUS"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S027",
+    "gold": "FACT",
+    "initial": "RECOMMENDATION",
+    "tuned": "FACT"
+  },
+  {
+    "meeting": "legal-meeting-100",
+    "span": "S028",
+    "gold": "ACTION_ITEM",
+    "initial": "ACTION_ITEM",
+    "tuned": "DECISION"
+  }
+]

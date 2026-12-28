@@ -1,0 +1,362 @@
+[
+  [
+    "M01",
+    "Nisha",
+    "OTHER",
+    "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+    247,
+    325
+  ],
+  [
+    "M01",
+    "Nisha",
+    "OTHER",
+    "Our purpose is to organise the file, not decide which side is telling the truth.",
+    326,
+    406
+  ],
+  [
+    "M01",
+    "Nisha",
+    "DOCUMENT_STATUS",
+    "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+    407,
+    511
+  ],
+  [
+    "M01",
+    "Nisha",
+    "OTHER",
+    "Neither document includes a court finding resolving that difference.",
+    512,
+    580
+  ],
+  [
+    "M02",
+    "Meera",
+    "FACT",
+    "The invoice total is INR 480,000.",
+    595,
+    628
+  ],
+  [
+    "M02",
+    "Meera",
+    "DOCUMENT_STATUS",
+    "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+    629,
+    727
+  ],
+  [
+    "M02",
+    "Meera",
+    "RECOMMENDATION",
+    "Please keep the petition's account separate from the respondent's account.",
+    728,
+    802
+  ],
+  [
+    "M02",
+    "Meera",
+    "OTHER",
+    "I do not want our meeting note to turn either assertion into a confirmed payment.",
+    803,
+    884
+  ],
+  [
+    "M03",
+    "Arjun",
+    "DEADLINE",
+    "The original reply puts the payment on 28 March 2026.",
+    899,
+    952
+  ],
+  [
+    "M03",
+    "Arjun",
+    "DEADLINE",
+    "The corrected reply puts it on 30 March 2026.",
+    953,
+    998
+  ],
+  [
+    "M03",
+    "Arjun",
+    "FACT",
+    "Those are different copies of one response, not two independent confirmations.",
+    999,
+    1077
+  ],
+  [
+    "M03",
+    "Arjun",
+    "RECOMMENDATION",
+    "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+    1078,
+    1190
+  ],
+  [
+    "M04",
+    "Nisha",
+    "OTHER",
+    "Agreed.",
+    1205,
+    1212
+  ],
+  [
+    "M04",
+    "Nisha",
+    "DECISION",
+    "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+    1213,
+    1358
+  ],
+  [
+    "M04",
+    "Nisha",
+    "RECOMMENDATION",
+    "We will clearly label the two dates as statements in the relevant copies.",
+    1359,
+    1432
+  ],
+  [
+    "M04",
+    "Nisha",
+    "FACT",
+    "Selecting the correction does not prove that a bank transfer occurred on either date.",
+    1433,
+    1518
+  ],
+  [
+    "M05",
+    "Meera",
+    "ACTION_ITEM",
+    "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+    1533,
+    1645
+  ],
+  [
+    "M05",
+    "Meera",
+    "DEADLINE",
+    "by 10 April 2026.",
+    1646,
+    1663
+  ],
+  [
+    "M05",
+    "Meera",
+    "ACTION_ITEM",
+    "If I cannot locate a payment reference, I will report that gap.",
+    1664,
+    1727
+  ],
+  [
+    "M05",
+    "Meera",
+    "ACTION_ITEM",
+    "I will not replace a missing bank record with the date stated in a reply.",
+    1728,
+    1801
+  ],
+  [
+    "M06",
+    "Arjun",
+    "FACT",
+    "The petition also mentions a no-dues certificate.",
+    1816,
+    1865
+  ],
+  [
+    "M06",
+    "Arjun",
+    "OTHER",
+    "For this meeting, that means a document saying no further amount is owed.",
+    1866,
+    1939
+  ],
+  [
+    "M06",
+    "Arjun",
+    "FACT",
+    "The petition says it was signed under pressure, while the reply calls it voluntary.",
+    1940,
+    2023
+  ],
+  [
+    "M06",
+    "Arjun",
+    "RECOMMENDATION",
+    "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+    2024,
+    2140
+  ],
+  [
+    "M07",
+    "Nisha",
+    "DECISION",
+    "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+    2155,
+    2320
+  ],
+  [
+    "M07",
+    "Nisha",
+    "ACTION_ITEM",
+    "Arjun, please prepare the short note",
+    2321,
+    2357
+  ],
+  [
+    "M07",
+    "Nisha",
+    "DEADLINE",
+    "by 11 April 2026.",
+    2358,
+    2375
+  ],
+  [
+    "M07",
+    "Nisha",
+    "OPEN_QUESTION",
+    "Link the statements about law to the passages you actually used and mark any unanswered question.",
+    2376,
+    2473
+  ],
+  [
+    "M08",
+    "Arjun",
+    "ACTION_ITEM",
+    "I accept that action.",
+    2488,
+    2509
+  ],
+  [
+    "M08",
+    "Arjun",
+    "ACTION_ITEM",
+    "I will keep the note short and include the source passages, not just case names.",
+    2510,
+    2590
+  ],
+  [
+    "M08",
+    "Arjun",
+    "ACTION_ITEM",
+    "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+    2591,
+    2682
+  ],
+  [
+    "M08",
+    "Arjun",
+    "OTHER",
+    "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+    2683,
+    2795
+  ],
+  [
+    "M09",
+    "Nisha",
+    "RECOMMENDATION",
+    "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+    2810,
+    2892
+  ],
+  [
+    "M09",
+    "Nisha",
+    "OTHER",
+    "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+    2893,
+    2989
+  ],
+  [
+    "M09",
+    "Nisha",
+    "DECISION",
+    "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+    2990,
+    3098
+  ],
+  [
+    "M10",
+    "Meera",
+    "RECOMMENDATION",
+    "Could we send a demand letter tomorrow?",
+    3113,
+    3152
+  ],
+  [
+    "M10",
+    "Meera",
+    "OTHER",
+    "That is a suggestion for discussion, not a commitment from me.",
+    3153,
+    3215
+  ],
+  [
+    "M10",
+    "Meera",
+    "DOCUMENT_STATUS",
+    "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+    3216,
+    3334
+  ],
+  [
+    "M10",
+    "Meera",
+    "OTHER",
+    "I would prefer that the record shows this uncertainty clearly.",
+    3335,
+    3397
+  ],
+  [
+    "M11",
+    "Nisha",
+    "OTHER",
+    "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+    3412,
+    3509
+  ],
+  [
+    "M11",
+    "Nisha",
+    "DECISION",
+    "Decision: keep any draft for review until the evidence gaps have been considered.",
+    3510,
+    3591
+  ],
+  [
+    "M11",
+    "Nisha",
+    "DECISION",
+    "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+    3592,
+    3708
+  ],
+  [
+    "M12",
+    "Arjun",
+    "ACTION_ITEM",
+    "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+    3723,
+    3827
+  ],
+  [
+    "M12",
+    "Arjun",
+    "OTHER",
+    "We have not set a deadline for my table update.",
+    3828,
+    3875
+  ],
+  [
+    "M12",
+    "Arjun",
+    "DECISION",
+    "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+    3876,
+    4024
+  ]
+]

@@ -1,0 +1,44 @@
+{
+  "records": [
+    "sc-2438a5933b0f5db1",
+    "sc-4c4284c9c3e39208",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-ab2a746e4d3deaf9",
+    "sc-abaf0e20b5b849c1",
+    "sc-cda23a965265eca6",
+    "sc-efbf193a24e75f12",
+    "statute-contract-extract"
+  ],
+  "edges": [
+    {
+      "key": "sc-2438a5933b0f5db1",
+      "section": "Contract Act §74",
+      "start": 48567,
+      "quote": "Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principl",
+      "pid": 1418
+    },
+    {
+      "key": "sc-796c056cd27c4167",
+      "section": "Contract Act §74",
+      "start": 23087,
+      "quote": "Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach and ii) where the contract contains a",
+      "pid": 3241
+    },
+    {
+      "key": "sc-7e4e483983b04ca5",
+      "section": "Contract Act §74",
+      "start": 10296,
+      "quote": "Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract as the amount to be paid in case\n\n(1) A.I.R. 1926 P.C. 1 932 of such breach, or i",
+      "pid": 3403
+    },
+    {
+      "key": "statute-contract-extract",
+      "section": "Contract Act §74",
+      "start": 11960,
+      "quote": "74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach",
+      "pid": 6534
+    }
+  ]
+}

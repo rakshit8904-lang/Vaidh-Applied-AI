@@ -1,0 +1,259 @@
+{
+  "log": [
+    {
+      "epoch": 1,
+      "dev": 0.1816849688111777,
+      "loss": 1.837570253159772
+    },
+    {
+      "epoch": 2,
+      "dev": 0.5402504093154504,
+      "loss": 0.9294079225123518
+    },
+    {
+      "epoch": 3,
+      "dev": 0.7128840704874725,
+      "loss": 0.39948083606167717
+    },
+    {
+      "epoch": 4,
+      "dev": 0.767269996696552,
+      "loss": 0.1947363089828331
+    },
+    {
+      "epoch": 5,
+      "dev": 0.774545981616427,
+      "loss": 0.11228565183807981
+    },
+    {
+      "epoch": 6,
+      "dev": 0.784511008490184,
+      "loss": 0.0731463905159676
+    },
+    {
+      "epoch": 7,
+      "dev": 0.7835639890443736,
+      "loss": 0.052011751917424486
+    },
+    {
+      "epoch": 8,
+      "dev": 0.7840355081924257,
+      "loss": 0.03931492692938364
+    },
+    {
+      "epoch": 9,
+      "dev": 0.7833540038010304,
+      "loss": 0.031051735205438406
+    },
+    {
+      "epoch": 10,
+      "dev": 0.7799393390669712,
+      "loss": 0.025351426455106994
+    },
+    {
+      "epoch": 11,
+      "dev": 0.779866333248969,
+      "loss": 0.021216235111401218
+    },
+    {
+      "epoch": 12,
+      "dev": 0.779866333248969,
+      "loss": 0.01811226865221263
+    },
+    {
+      "epoch": 13,
+      "dev": 0.7835480483592557,
+      "loss": 0.0157166602636526
+    },
+    {
+      "epoch": 14,
+      "dev": 0.7835480483592557,
+      "loss": 0.013822775135341463
+    },
+    {
+      "epoch": 15,
+      "dev": 0.7835480483592557,
+      "loss": 0.012299966943343767
+    },
+    {
+      "epoch": 16,
+      "dev": 0.7835480483592557,
+      "loss": 0.011053022982313393
+    }
+  ],
+  "initial": {
+    "OTHER": {
+      "precision": 0.06153846153846154,
+      "recall": 0.11764705882352941,
+      "f1-score": 0.08080808080808081,
+      "support": 34.0
+    },
+    "FACT": {
+      "precision": 0.021739130434782608,
+      "recall": 0.024390243902439025,
+      "f1-score": 0.022988505747126436,
+      "support": 41.0
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.06451612903225806,
+      "recall": 0.125,
+      "f1-score": 0.0851063829787234,
+      "support": 16.0
+    },
+    "ACTION_ITEM": {
+      "precision": 0.21428571428571427,
+      "recall": 0.05172413793103448,
+      "f1-score": 0.08333333333333333,
+      "support": 58.0
+    },
+    "DECISION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 37.0
+    },
+    "RECOMMENDATION": {
+      "precision": 0.0963855421686747,
+      "recall": 0.17777777777777778,
+      "f1-score": 0.125,
+      "support": 45.0
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 24.0
+    },
+    "RISK": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 14.0
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "DEADLINE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 23.0
+    },
+    "accuracy": 0.05341246290801187,
+    "macro avg": {
+      "precision": 0.03820541478832426,
+      "recall": 0.041378268202898395,
+      "f1-score": 0.03310302523893866,
+      "support": 337.0
+    },
+    "weighted avg": {
+      "precision": 0.061667035403002064,
+      "recall": 0.05341246290801187,
+      "f1-score": 0.04602385443353068,
+      "support": 337.0
+    }
+  },
+  "tuned": {
+    "OTHER": {
+      "precision": 0.5652173913043478,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.65,
+      "support": 34.0
+    },
+    "FACT": {
+      "precision": 0.5897435897435898,
+      "recall": 0.5609756097560976,
+      "f1-score": 0.575,
+      "support": 41.0
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1-score": 0.896551724137931,
+      "support": 16.0
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 0.8571428571428571,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.8888888888888888,
+      "support": 13.0
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.4166666666666667,
+      "recall": 0.3125,
+      "f1-score": 0.35714285714285715,
+      "support": 16.0
+    },
+    "ACTION_ITEM": {
+      "precision": 0.9130434782608695,
+      "recall": 0.7241379310344828,
+      "f1-score": 0.8076923076923077,
+      "support": 58.0
+    },
+    "DECISION": {
+      "precision": 0.5789473684210527,
+      "recall": 0.5945945945945946,
+      "f1-score": 0.5866666666666667,
+      "support": 37.0
+    },
+    "RECOMMENDATION": {
+      "precision": 0.7872340425531915,
+      "recall": 0.8222222222222222,
+      "f1-score": 0.8043478260869565,
+      "support": 45.0
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.88,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.8979591836734694,
+      "support": 24.0
+    },
+    "RISK": {
+      "precision": 0.9285714285714286,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9285714285714286,
+      "support": 14.0
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "DEADLINE": {
+      "precision": 0.8846153846153846,
+      "recall": 1.0,
+      "f1-score": 0.9387755102040817,
+      "support": 23.0
+    },
+    "accuracy": 0.7537091988130564,
+    "macro avg": {
+      "precision": 0.778529889822302,
+      "recall": 0.779995938189613,
+      "f1-score": 0.7751077802301299,
+      "support": 337.0
+    },
+    "weighted avg": {
+      "precision": 0.7612299286484494,
+      "recall": 0.7537091988130564,
+      "f1-score": 0.7528075673613958,
+      "support": 337.0
+    }
+  },
+  "encoder_change": 14.116358142006014
+}
